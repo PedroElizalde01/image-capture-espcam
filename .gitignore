@@ -1,0 +1,4 @@
+frames/
+host/.venv/
+host/venv/
+host/__pycache__/
